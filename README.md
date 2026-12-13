@@ -1,6 +1,6 @@
-# PSVITADEV Docker Container Builder
+# PSVITADEV Release Builder
 
-Docker container builder for the PSVITADEV SDK. It is pushed automatically to [the DockerHub](https://hub.docker.com/r/psvitadev/psvitadev).
+Release builder for the PSVITADEV SDK, which at the moment just means a docker container. It is pushed automatically to [the DockerHub](https://hub.docker.com/r/psvitadev/psvitadev).
 
 The image can be downloaded using the following command from a terminal:
 
