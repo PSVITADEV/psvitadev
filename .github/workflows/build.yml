@@ -5,6 +5,10 @@ on:
   repository_dispatch:
     types: [run_build]
 
+concurrency:
+  group: run_build
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
